@@ -3,7 +3,7 @@
 
 package:
   name: r-cctensor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 76617f8118b002b56265da397b50161a50f2703539c85de6020f30ad76c162fd
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
